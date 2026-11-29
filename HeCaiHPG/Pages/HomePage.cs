@@ -45,6 +45,8 @@ public class HomePage : ContentPage
 			await Navigation.PushAsync(new ListPage("开奖记录", HpgData.GroupRecord))));
 		stack.Children.Add(MakeButton("🧩  属性与参数", "内置属性 / 参数 / 自定属性", async () =>
 			await Navigation.PushAsync(new ListPage("属性与参数", HpgData.GroupAttr))));
+		stack.Children.Add(MakeButton("🔄  属性转换", "号码 ↔ 属性值（基于内置属性表）", async () =>
+			await Navigation.PushAsync(new ConvertPage())));
 		stack.Children.Add(MakeButton("🧮  公式库与幻方", "公式库 / 幻方组 / 规律参数", async () =>
 			await Navigation.PushAsync(new ListPage("公式库与幻方", HpgData.GroupFormula, HpgData.GroupMagic, HpgData.GroupRule))));
 
